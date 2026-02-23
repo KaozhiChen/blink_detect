@@ -1,0 +1,16 @@
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+
+# Optional: recorded demo videos
+*record*.mp4
+*demo*.mp4
+
+# Python cache
+__pycache__/
+*.pyc
+
